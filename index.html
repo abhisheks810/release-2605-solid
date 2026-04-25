@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oura Ring 4 DIY Plan — MVP</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Oura Ring 4 DIY Plan (MVP)</h1>
+      <p class="subtitle">
+        A starter tracker for building better sleep, recovery, and activity habits.
+      </p>
+
+      <section class="card">
+        <h2>Today's Inputs</h2>
+        <form id="entry-form">
+          <label>
+            Sleep duration (hours)
+            <input id="sleepHours" type="number" min="0" max="24" step="0.1" required />
+          </label>
+
+          <label>
+            Resting heart rate (bpm)
+            <input id="rhr" type="number" min="20" max="220" required />
+          </label>
+
+          <label>
+            Activity minutes
+            <input id="activityMinutes" type="number" min="0" max="1440" required />
+          </label>
+
+          <button type="submit">Save Entry</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>7-day Summary</h2>
+        <div id="summary"></div>
+      </section>
+
+      <section class="card">
+        <h2>Recent Entries</h2>
+        <ul id="entries"></ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
